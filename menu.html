@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daftar menu ayam geprek dan minuman RestoReserve.">
+
+    <title>Menu | RM MBANIS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/menu.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                RM<span>MBANIS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Buka navigasi" aria-expanded="false">☰</button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a class="nav-link" href="index.html">Beranda</a></li>
+                <li><a class="nav-link" href="index.html#tentang">Tentang</a></li>
+                <li><a class="nav-link active" href="menu.html">Menu</a></li>
+                <li><a class="nav-link" href="index.html#kontak">Kontak</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="menu-hero">
+            <div class="container">
+
+                <p class="eyebrow">PILIHAN MENU KAMI</p>
+
+                <h1>Menu Lezat untuk Menemani Harimu</h1>
+
+                <p>
+                    Pilih ayam geprek favorit dan minuman segar
+                    sesuai seleramu.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="menu-page-section container">
+
+            <div class="menu-tools">
+
+                <label class="search-box">
+                    <span class="visually-hidden">Cari menu</span>
+                    <span aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari menu..."
+                        autocomplete="off"
+                    >
+                </label>
+
+                <div class="category-list">
+
+                    <button
+                        class="category-btn active"
+                        type="button"
+                        data-category="Semua">
+                        Semua
+                    </button>
+
+                    <button
+                        class="category-btn"
+                        type="button"
+                        data-category="Makanan">
+                        Makanan
+                    </button>
+
+                    <button
+                        class="category-btn"
+                        type="button"
+                        data-category="Minuman">
+                        Minuman
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="menu-result-heading">
+                <h2>Daftar Menu</h2>
+                <span id="menuCount">5 menu</span>
+            </div>
+
+            <div class="menu-grid" id="menuList"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+
+                <h3>Menu tidak ditemukan</h3>
+
+                <p>
+                    Coba gunakan kata kunci atau kategori yang berbeda.
+                </p>
+
+                <button class="btn btn-dark" id="resetFilter" type="button">
+                    Reset Pencarian
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+
+            <a class="logo" href="index.html">
+                RM<span>MBANIS</span>
+            </a>
+
+            <p>
+                Ayam geprek lezat dengan pilihan sambal dan minuman segar.
+            </p>
+
+            <small>
+                © <span id="currentYear"></span>
+                RM MBANIS. Semua hak dilindungi.
+            </small>
+
+        </div>
+    </footer>
+
+</body>
+</html>
