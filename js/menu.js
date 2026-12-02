@@ -96,7 +96,6 @@ function displayMenus(menuData) {
 
         imageWrapper.appendChild(image);
 
-        // BADGE MENU
         if (menu.badge) {
             const badge = document.createElement("span");
             badge.className = "menu-badge";

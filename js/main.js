@@ -15,7 +15,6 @@ if (menuToggle && navMenu) {
         menuToggle.textContent = isOpen ? "✕" : "☰";
     });
 
-    // Menutup navigasi setelah link diklik
     document.querySelectorAll(".nav-link").forEach(function (link) {
         link.addEventListener("click", function () {
             navMenu.classList.remove("show");
@@ -27,7 +26,6 @@ if (menuToggle && navMenu) {
     });
 }
 
-// TAHUN OTOMATIS PADA FOOTER
 const currentYear = document.getElementById("currentYear");
 
 if (currentYear) {
